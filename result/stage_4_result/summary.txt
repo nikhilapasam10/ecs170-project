@@ -1,0 +1,11 @@
+Stage 4 Summary
+
+Classification
+RNN: {'accuracy': 0.5369, 'precision': 0.528, 'recall': 0.6964, 'f1': 0.6006}
+LSTM: {'accuracy': 0.7353, 'precision': 0.7646, 'recall': 0.6799, 'f1': 0.7198}
+GRU: {'accuracy': 0.8084, 'precision': 0.9029, 'recall': 0.691, 'f1': 0.7829}
+
+Generation
+RNN: what did the battle go to the other i'm all from the road because he needed to get to be but
+LSTM: what did the 9 to the other the i'm for the other more is that the other in and he out
+GRU: what did the battle to the other i'm i'm all his head and a thanksgiving the japanese in and he was

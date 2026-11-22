@@ -1,0 +1,7 @@
+config,accuracy,precision,recall,f1
+Baseline (hidden=128, drop=0.4),0.7409,0.8412,0.5938,0.6962
+Larger hidden (hidden=256, drop=0.4),0.7342,0.6985,0.8242,0.7561
+Smaller hidden (hidden=64, drop=0.4),0.816,0.7846,0.871,0.8256
+No dropout (hidden=128, drop=0.0),0.5218,0.8487,0.053,0.0997
+Higher dropout (hidden=128, drop=0.6),0.7874,0.7883,0.7857,0.787
+More epochs (hidden=128, drop=0.4, ep=8),0.8223,0.8855,0.7402,0.8064
