@@ -27,11 +27,11 @@ RESULT_DIR = os.path.join(REPO_ROOT, 'result', 'stage_5_result')
 # per-dataset training hyper-parameters
 DATASET_CONFIG = {
     'cora': {'hidden_dim': 16, 'dropout': 0.5, 'learning_rate': 0.01,
-             'weight_decay': 5e-4, 'max_epoch': 200},
+             'weight_decay': 5e-4, 'max_epoch': 200, 'patience': None},
     'citeseer': {'hidden_dim': 16, 'dropout': 0.5, 'learning_rate': 0.01,
-                 'weight_decay': 5e-4, 'max_epoch': 200},
+                 'weight_decay': 5e-4, 'max_epoch': 200, 'patience': None},
     'pubmed': {'hidden_dim': 16, 'dropout': 0.5, 'learning_rate': 0.01,
-               'weight_decay': 5e-4, 'max_epoch': 200},
+               'weight_decay': 5e-4, 'max_epoch': 200, 'patience': None},
 }
 
 # ablation variants
