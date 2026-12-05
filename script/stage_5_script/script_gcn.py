@@ -12,7 +12,7 @@ import numpy as np
 import torch
 
 from local_code.stage_5_code.dataset_loader import Dataset_Loader
-from local_code.stage_5_code.evaluate_metrics import Evaluate_Metrics
+from local_code.stage_5_code.evaluation_metrics import Evaluate_Metrics
 from local_code.stage_5_code.method_gcn import Method_GCN
 from local_code.stage_5_code.result_saver import Result_Saver
 
